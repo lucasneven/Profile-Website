@@ -182,7 +182,8 @@ export function SiteNavbar() {
   const active = useActiveSection();
 
   return (
-    <Navbar className="fixed top-4">
+    // z-50: above page content that uses z-40 (the Experience timeline's sticky titles)
+    <Navbar className="fixed top-4 z-50">
       {/* min-w-fit! lets the scrolled pill grow to fit the links */}
       <NavBody className="max-w-6xl min-w-fit! gap-10 px-6">
         <Logo />

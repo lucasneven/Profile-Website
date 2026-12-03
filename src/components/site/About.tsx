@@ -5,7 +5,7 @@ import { Section } from "@/components/site/Section";
 import { SweepHighlight } from "@/components/site/SweepHighlight";
 import { profile } from "@/lib/data";
 
-const highlight = ["building", "robots", "bouldering", "RS3"];
+const highlight = ["building", "robots", "bouldering"];
 
 export function About() {
   return (
