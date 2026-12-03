@@ -10,7 +10,7 @@ export const profile = {
   school: "Junior at Malibu High, CS at Santa Monica College.",
   email: "lucashneven@gmail.com",
   about:
-    "Hey, I'm Lucas, a junior at Malibu High. I like building things, like robots and software. When I'm not doing schoolwork or building, I'm bouldering, lifting or driving my RS3.",
+    "Hey, I'm Lucas, a junior at Malibu High. I like building things, like robots and software. When I'm not doing schoolwork or building, I'm bouldering or lifting.",
 };
 
 export const navLinks = [
@@ -38,16 +38,9 @@ export const socials: { name: string; icon: "github" | "instagram" | "x"; href: 
   { name: "X", icon: "x", href: "" },
 ];
 
+// The timeline, oldest first: each entry led to the next one.
 // status is the small tag next to the role, e.g. "Past" or "Current".
 export const experience = [
-  {
-    title: "Wilkinson",
-    role: "Intern",
-    org: "Wilkinson Global Asset Management",
-    date: "August 2026",
-    status: "Past",
-    text: "Mapped how the Operations and Client Services teams work, then started an internal workflow project based on it.",
-  },
   {
     title: "Kosik Lab",
     role: "Research Intern",
@@ -55,6 +48,22 @@ export const experience = [
     date: "2026 · Professor Kenneth Kosik · brain organoid research",
     status: "Past",
     text: "Helped build the lab's workflow web app: the front end, job tracking (like organoid feeding), and antibody management and tracking, which the lab relies on. The app's owner is now turning it into a startup for UCSB's New Venture Competition.",
+  },
+  {
+    title: "Wilkinson",
+    role: "Intern",
+    org: "Wilkinson Global Asset Management",
+    date: "August 2026",
+    status: "Past",
+    text: "The skills I learned at the Kosik Lab made this internship possible. I mapped how the Operations and Client Services teams work, then started an internal workflow project based on it.",
+  },
+  {
+    title: "Startup Team",
+    role: "Founder & President",
+    org: "Software Startup Team, Malibu High School",
+    date: "2026 to present",
+    status: "Current",
+    text: "After Wilkinson, I wanted to teach people how to code properly with AI, so I started a software development team at my school. Students learn git and AI-assisted development and ship real software.",
   },
 ];
 
@@ -76,18 +85,18 @@ type Project = Photo & {
 
 export const projects: Project[] = [
   {
-    tag: "Never launched · Lesson learned",
+    tag: "Built · Web app",
     title: "Stackd",
-    text: "A financial literacy app: Duolingo-style bite-size lessons with streaks and XP, an AI money coach, and a paid subscription. I shut it down before launch after realizing people rarely pay to learn finance. Lesson: validate demand before building.",
+    text: "I built a financial literacy app: Duolingo-style bite-size lessons with streaks and XP, an AI money coach, and a paid subscription.",
     stack: "React · Supabase · Stripe",
     icon: "layers",
     photo: "stackd",
     photoAlt: "Stackd's landing page: learn credit in 5 minutes a day, next to a simulated credit score card",
   },
   {
-    tag: "Ended · Automation",
+    tag: "Built · Automation",
     title: "ButterBot",
-    text: "A Telegram bot that sent me a daily brief: the moves in my holdings plus the market news that mattered. It ran on a Mac mini until cost and API limits ended it.",
+    text: "I built a Telegram bot, run on a Mac mini, that sent me a daily brief: the moves in my holdings plus the market news that mattered.",
     stack: "Python · Telegram · cron",
     icon: "bot",
     photo: "butterbot",
@@ -111,9 +120,9 @@ export const projects: Project[] = [
     photoAlt: "The lab app's antibody inventory: vials left, low-stock flags, and where each antibody is stored",
   },
   {
-    tag: "Ended · E-commerce",
+    tag: "Built · E-commerce",
     title: "Spirit of the Forest",
-    text: "A wellness and essential oil brand, sourced in partnership with an Amazon community. I built the Shopify store, but it never made a sale before it ended.",
+    text: "I built the Shopify store for a wellness and essential oil brand, sourced in partnership with an Amazon community.",
     stack: "Shopify",
     icon: "droplet",
     photo: "spirit-of-the-forest",
